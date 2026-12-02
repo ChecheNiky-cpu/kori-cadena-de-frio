@@ -1,0 +1,16 @@
+config.py
+key.pem
+cert.pem
+cert_ip.txt
+kori_qr.png
+registro.log
+arduino_secrets.h
+.venv/
+__pycache__/
+local.properties
+.idea/
+.gradle/
+build/
+*.iml
+*.log
+!evidencia/registro_ejemplo.log

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1) Bloquea todo http://.  2) Confía SOLO en el certificado del intermediario (res/raw/intermediario_cert.pem). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="@raw/intermediario_cert" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

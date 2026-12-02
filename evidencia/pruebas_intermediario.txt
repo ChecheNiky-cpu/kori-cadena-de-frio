@@ -1,0 +1,17 @@
+OK   Login correcto: esperado 200, obtenido 200
+OK   Sin login: GET /temperatura: esperado 401, obtenido 401
+OK   Token falso: esperado 401, obtenido 401
+OK   Clave incorrecta: esperado 401, obtenido 401
+OK   Lectura con sesión: esperado 200, obtenido 200
+OK   Rango válido: esperado 200, obtenido 200
+OK   Dato inválido (rango fuera de -40..125): esperado 422, obtenido 422
+OK   Dato inválido (min >= max): esperado 422, obtenido 422
+OK   Dato inválido (campo extra): esperado 422, obtenido 422
+OK   Dato inválido (silenciar=1): esperado 422, obtenido 422
+OK   Silenciar alarma: esperado 200, obtenido 200
+OK   Impostor: certificado no confiable: esperado SSLError, obtenido SSLError
+OK   HTTP plano al puerto HTTPS: esperado True, obtenido True
+OK   Logout: esperado 200, obtenido 200
+OK   Token tras logout: esperado 401, obtenido 401
+
+15/15 pruebas correctas

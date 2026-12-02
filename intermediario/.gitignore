@@ -1,0 +1,7 @@
+config.py
+key.pem
+cert.pem
+registro.log
+kori_qr.png
+.venv/
+__pycache__/
